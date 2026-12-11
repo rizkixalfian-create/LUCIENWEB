@@ -1,0 +1,18 @@
+PERBAIKAN DEPENDENCY AXIOS
+
+Paket ini sudah diperbaiki agar tetap memakai Startup Command: node index.js.
+Pada start pertama, index.js akan memeriksa apakah axios tersedia. Jika belum,
+script akan menjalankan npm install axios@0.21.4 sebelum memuat modul bot yang
+membutuhkan axios. Koneksi internet dan izin menjalankan npm diperlukan.
+
+package.json dan package-lock.json juga sudah disinkronkan dengan dependency axios.
+
+Cara pasang:
+1. Stop server.
+2. Backup folder database dan session.
+3. Extract ZIP ini ke direktori utama /home/container (jangan membuat folder bertingkat).
+4. Pertahankan Startup Command: node index.js.
+5. Start server dan tunggu proses instalasi pertama selesai.
+
+Jika npm gagal mengakses registry, minta admin panel mengaktifkan akses npm/registry
+atau menjalankan npm install di direktori server.

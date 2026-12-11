@@ -1,0 +1,2 @@
+export const getPermissions = async () => ({ pairing: { free: true, premium: true }, qr: { free: true, premium: true }, status: { free: true, premium: true }, basic_commands: { free: true, premium: true }, multi_session: { free: false, premium: true }, advanced_settings: { free: false, premium: true }, custom_settings: { free: false, premium: true }, premium_plugins: { free: false, premium: true } });
+export const updatePermissions = async (permissions) => ({ updated: true, permissions });
