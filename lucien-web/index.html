@@ -34,18 +34,9 @@
       <p>Sewa bot WhatsApp dengan paket fleksibel dan aktivasi cepat melalui live chat admin.</p>
     </div>
     <div class="card-grid">
-      <article class="card">
-        <h3>Paket Starter</h3>
-        <p>Durasi 7 hari. Cocok untuk uji coba fitur dasar bot WhatsApp Anda.</p>
-      </article>
-      <article class="card">
-        <h3>Paket Pro</h3>
-        <p>Durasi 30 hari. Akses fitur lanjutan, multi-session, dan dukungan prioritas.</p>
-      </article>
-      <article class="card">
-        <h3>Paket Enterprise</h3>
-        <p>Durasi 90 hari. Full akses semua plugin premium, pengaturan kustom, dan integrasi lanjutan.</p>
-      </article>
+      <article class="card"><h3>Paket Starter</h3><p>Durasi 7 hari. Cocok untuk uji coba fitur dasar bot WhatsApp Anda.</p></article>
+      <article class="card"><h3>Paket Pro</h3><p>Durasi 30 hari. Akses fitur lanjutan, multi-session, dan dukungan prioritas.</p></article>
+      <article class="card"><h3>Paket Enterprise</h3><p>Durasi 90 hari. Full akses semua plugin premium, pengaturan kustom, dan integrasi lanjutan.</p></article>
     </div>
   </section>
 
@@ -55,14 +46,8 @@
       <p>Jadikan nomor WhatsApp Anda sebagai bot pribadi secara gratis atau dengan fitur premium.</p>
     </div>
     <div class="card-grid">
-      <article class="card">
-        <h3>Free</h3>
-        <p>Maksimal 1 nomor WhatsApp. Pairing Code, QR Code, status koneksi, dan fitur bot dasar.</p>
-      </article>
-      <article class="card">
-        <h3>Premium</h3>
-        <p>Maksimal 10 nomor WhatsApp. Fitur lanjutan, pengaturan multi-session, plugin premium, dan pengaturan kustom.</p>
-      </article>
+      <article class="card"><h3>Free</h3><p>Maksimal 1 nomor WhatsApp. Pairing Code, QR Code, status koneksi, dan fitur bot dasar.</p></article>
+      <article class="card"><h3>Premium</h3><p>Maksimal 10 nomor WhatsApp. Fitur lanjutan, pengaturan multi-session, plugin premium, dan pengaturan kustom.</p></article>
     </div>
   </section>
 
@@ -72,41 +57,42 @@
       <p>Upgrade ke Premium untuk akses penuh semua fitur bot dan pengelolaan multi-session.</p>
     </div>
     <div style="text-align:center; margin-top:2rem;">
-      <a href="#" class="btn-primary">Upgrade Premium</a>
+      <a href="#dashboard" class="btn-primary">Upgrade Premium</a>
     </div>
   </section>
 
   <section id="about" class="section">
-    <div class="section-header">
-      <h2>Tentang Developer</h2>
-      <p>Platform ini dikembangkan oleh tim Lucien.</p>
-    </div>
+    <div class="section-header"><h2>Tentang Developer</h2><p>Platform ini dikembangkan oleh Lucien.</p></div>
     <div class="panel-border" style="padding:2rem; max-width:720px; margin:0 auto;">
       <h3>Lucien</h3>
       <p><strong>Username:</strong> Lucienskiy</p>
-      <p><strong>Role:</strong> Software Engineer & Programmer</p>
+      <p><strong>Role:</strong> Software Engineer &amp; Programmer</p>
       <p><strong>Email:</strong> lucienexe.id@gmail.com</p>
-      <p><strong>Instagram:</strong> <a href="#" style="color: var(--purple-glow);">@lucienskiy</a></p>
-      <p><strong>Telegram:</strong> <a href="#" style="color: var(--purple-glow);">@Lucienexeid</a></p>
-      <p><strong>Website:</strong> <a href="#" style="color: var(--purple-glow);">lucienexe-portofolio.vercel.app</a></p>
+      <p><strong>Instagram:</strong> <a href="https://instagram.com/lucienskiy" rel="noopener" target="_blank" style="color: var(--purple-glow);">@lucienskiy</a></p>
+      <p><strong>Telegram:</strong> <a href="https://t.me/Lucienexeid" rel="noopener" target="_blank" style="color: var(--purple-glow);">@Lucienexeid</a></p>
+      <p><strong>Website:</strong> <a href="https://lucienexe-portofolio.vercel.app" rel="noopener" target="_blank" style="color: var(--purple-glow);">lucienexe-portofolio.vercel.app</a></p>
     </div>
   </section>
 
   <section id="dashboard" class="section" style="min-height:80vh; display:flex; flex-direction:column; align-items:center; justify-content:center;">
     <h2>Dashboard</h2>
     <p style="color: var(--text-dim); text-align:center; margin-bottom:2rem;">Masuk untuk mengelola bot, sesi WhatsApp, pesanan, dan pengaturan akun Anda.</p>
-    <a href="#" class="btn-primary">Masuk dengan Google</a>
+    <a href="/auth/google" class="btn-primary" id="google-login">Masuk dengan Google</a>
+    <p id="login-status" role="status" aria-live="polite" style="margin-top:1rem;color:var(--text-dim);"></p>
   </section>
 
   <footer class="footer">
     <div class="footer-brand">LUCIEN</div>
     <p>© 2026 Lucienexe. All Rights Reserved.</p>
     <div class="footer-links">
-      <a href="#sewa">Sewa</a>
-      <a href="#jadibot">Jadi Bot</a>
-      <a href="#premium">Premium</a>
-      <a href="#about">Tentang</a>
+      <a href="#sewa">Sewa</a><a href="#jadibot">Jadi Bot</a><a href="#premium">Premium</a><a href="#about">Tentang</a>
     </div>
   </footer>
+  <script>
+    const params = new URLSearchParams(location.search);
+    const status = document.getElementById('login-status');
+    if (params.get('login') === 'success') status.textContent = 'Login berhasil. Akun Anda sudah terhubung.';
+    if (params.get('login') === 'failed') status.textContent = 'Login gagal. Periksa konfigurasi OAuth dan callback URL.';
+  </script>
 </body>
 </html>
