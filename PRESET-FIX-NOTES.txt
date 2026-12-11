@@ -1,0 +1,26 @@
+Lucien Preset Sync — MTProto integration
+
+Perubahan:
+1. handle/preset.js kini menggunakan Telegram MTProto (GramJS), bukan preview HTML t.me/s.
+2. Riwayat diambil dalam batch 100 pesan dengan cursor ID dan checkpoint setiap halaman.
+3. Sinkronisasi terbaru tetap berjalan berkala.
+4. Parsing membaca teks pesan, URL biasa, dan URL tersembunyi pada entity Telegram.
+5. Ditambahkan lib/presetMtproto.js untuk koneksi sesi MTProto.
+6. Ditambahkan scripts/telegram-preset-login.js untuk autentikasi Telegram satu kali melalui Console.
+7. Ditambahkan petunjuk di PRESET-MTPROTO-SETUP.md.
+8. .secrets dikecualikan dari backup ZIP agar API Hash dan sesi Telegram tidak ikut tersebar.
+
+Setup:
+- Jalankan npm install dari Console server.
+- Jalankan node scripts/telegram-preset-login.js.
+- Masukkan API ID, API Hash, nomor Telegram, OTP, dan password 2FA (jika ada) hanya di Console server.
+- Setelah LOGIN MTProto BERHASIL, restart Lucien Bot.
+- Uji .preset status, .preset sync, dan .preset nama di grup.
+
+Catatan:
+- Jangan hapus folder session WhatsApp.
+- Jangan membagikan .secrets/telegram-preset.config.json atau .secrets/telegram-preset.session.
+- Akun Telegram harus bisa mengakses @presetdizzy.
+- Telegram dapat menerapkan FLOOD_WAIT; tunggu sesuai pesan error.
+- Tidak dapat mengambil pesan yang sudah dihapus atau tidak tersedia bagi akun.
+- Koneksi live ke Telegram dan pairing akun tidak dapat diuji dari lingkungan build ini.

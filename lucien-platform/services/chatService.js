@@ -1,0 +1,2 @@
+export const saveMessage = async (conversationId, senderType, senderId, content, messageType = 'text', mediaPath = null) => ({ id: Date.now(), conversation_id: conversationId, sender_type: senderType, sender_id: senderId, message_type: messageType, content, media_path: mediaPath, timestamp: new Date().toISOString(), delivery_status: 'sent' });
+export const getConversationHistory = async (conversationId) => ({ messages: [], conversation_id: conversationId });

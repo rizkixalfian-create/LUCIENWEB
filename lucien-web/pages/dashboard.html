@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard — LUCIEN</title>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <nav class="nav">
+    <a class="nav-logo" href="../index.html">LUCIEN</a>
+    <div class="nav-links">
+      <a href="#overview">Overview</a>
+      <a href="#sessions">Sesi</a>
+      <a href="#orders">Pesanan</a>
+      <a href="#chat">Live Chat</a>
+      <a href="#terminal">Terminal</a>
+      <a href="#dns">Website & DNS</a>
+      <a href="#profile">Profil</a>
+    </div>
+  </nav>
+
+  <main style="padding: 7rem 2rem 4rem; max-width: 1200px; margin: 0 auto;">
+    <section id="overview" class="section">
+      <div class="section-header"><h2>Dashboard Overview</h2></div>
+      <div class="card-grid">
+        <article class="card"><h3>Pengguna</h3><p>Total pengguna terdaftar.</p></article>
+        <article class="card"><h3>Premium</h3><p>Jumlah pengguna premium aktif.</p></article>
+        <article class="card"><h3>Sesi WhatsApp</h3><p>Jumlah sesi bot yang terhubung.</p></article>
+        <article class="card"><h3>Bot Online</h3><p>Jumlah bot yang sedang aktif.</p></article>
+      </div>
+    </section>
+
+    <section id="sessions" class="section">
+      <div class="section-header"><h2>WhatsApp Sessions</h2><p>Kelola sesi bot, pairing code, QR code, dan status koneksi.</p></div>
+      <div class="panel-border" style="padding:2rem;">
+        <h3>Sesi Aktif</h3>
+        <p>Belum ada sesi terhubung. Gunakan fitur Jadi Bot untuk menghubungkan nomor WhatsApp.</p>
+      </div>
+    </section>
+
+    <section id="orders" class="section">
+      <div class="section-header"><h2>Pesanan</h2><p>Daftar pesanan sewa bot, status pembayaran, dan aktivasi layanan.</p></div>
+      <div class="panel-border" style="padding:2rem;">
+        <p>Belum ada pesanan.</p>
+      </div>
+    </section>
+
+    <section id="chat" class="section">
+      <div class="section-header"><h2>Live Chat Admin</h2><p>Komunikasi dua arah dengan admin melalui WhatsApp untuk pembayaran dan dukungan.</p></div>
+      <div class="panel-border" style="padding:2rem; min-height:300px;">
+        <p>Mulai percakapan untuk menghubungi admin.</p>
+        <a href="#" class="btn-primary" style="margin-top:1rem;">Buka Live Chat</a>
+      </div>
+    </section>
+
+    <section id="terminal" class="section">
+      <div class="section-header"><h2>Terminal</h2><p>Monitoring proses bot, log, dan informasi resource server.</p></div>
+      <div class="panel-border" style="padding:2rem; background:#0a0510; color:#8a7aa8; font-family:'JetBrains Mono',monospace; font-size:0.85rem;">
+        <pre>[LUCIEN] Bot Platform Server Running
+[INFO] Multi-session enabled.
+[INFO] Waiting for WhatsApp connections...
+[INFO] WebSocket server active.</pre>
+      </div>
+    </section>
+
+    <section id="dns" class="section">
+      <div class="section-header"><h2>Website & DNS</h2><p>Hubungkan domain dan kelola konfigurasi DNS melalui Cloudflare.</p></div>
+      <div class="panel-border" style="padding:2rem;">
+        <h3>Tambahkan Domain</h3>
+        <p>Masukkan domain Anda untuk memulai konfigurasi CNAME dan TXT.</p>
+        <a href="#" class="btn-outline" style="margin-top:1rem;">Tambahkan Domain</a>
+      </div>
+    </section>
+
+    <section id="profile" class="section">
+      <div class="section-header"><h2>Profil</h2></div>
+      <div class="panel-border" style="padding:2rem;">
+        <h3>Akun</h3>
+        <p>Kelola profil, status premium, dan riwayat login.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

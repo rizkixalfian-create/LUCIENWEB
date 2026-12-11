@@ -1,0 +1,52 @@
+{
+  "groups": {
+    "120363416107674225@g.us": {
+      "enabled": true,
+      "kick": true,
+      "auto": false,
+      "localOnly": false,
+      "items": [],
+      "safeHashes": [],
+      "warnings": {}
+    },
+    "120363412693583671@g.us": {
+      "enabled": false,
+      "kick": false,
+      "auto": false,
+      "localOnly": false,
+      "items": [],
+      "safeHashes": [],
+      "warnings": {}
+    },
+    "120363425387268221@g.us": {
+      "enabled": false,
+      "kick": false,
+      "auto": false,
+      "localOnly": false,
+      "items": [],
+      "safeHashes": [],
+      "warnings": {}
+    },
+    "120363433432062438@g.us": {
+      "enabled": false,
+      "kick": false,
+      "auto": false,
+      "localOnly": false,
+      "items": [],
+      "safeHashes": [],
+      "warnings": {}
+    },
+    "120363426417485699@g.us": {
+      "enabled": false,
+      "kick": false,
+      "auto": false,
+      "localOnly": false,
+      "items": [],
+      "safeHashes": [],
+      "warnings": {}
+    }
+  },
+  "global": {
+    "items": []
+  }
+}
